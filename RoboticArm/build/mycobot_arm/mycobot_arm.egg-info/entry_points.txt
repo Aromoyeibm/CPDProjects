@@ -1,0 +1,2 @@
+[console_scripts]
+arm_node = mycobot_arm.arm_node:main
